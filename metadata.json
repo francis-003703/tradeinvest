@@ -1,0 +1,6 @@
+{
+  "name": "Trade Invest",
+  "description": "Kenyan investment platform with KES double-entry wallet ledger, M-Pesa STK Push integration, investment marketplace, and institutional administration portal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
